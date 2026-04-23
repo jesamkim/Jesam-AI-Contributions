@@ -1,31 +1,58 @@
 # 김제삼 (Jesam Kim)
 
+> **AWS Solutions Architect** · Generative AI · Multi-Agent Systems · MLOps
+> [jesamkim@amazon.com](mailto:jesamkim@amazon.com) · [LinkedIn](https://www.linkedin.com/in/jesamkim) · [GitHub](https://github.com/jesamkim) · [AI Tech Blog](https://jesamkim.github.io/ai-tech-blog/)
+
+AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕는 Solutions Architect. AWS Korea Tech Blog / Machine Learning Blog에 다수 기고, AWS Summit·Innovate·AI x Industry Week 등 주요 컨퍼런스에서 발표, 다수의 오픈소스·워크샵 자산을 운영합니다.
+
+---
+
 ## 📑 Technical Blog Posts and Publications
 
-1. 김제삼, **"Amazon Bedrock과 Claude Agent SDK로 서버리스 멀티 에이전트 구현하기"**, *AWS Korea Tech Blog*, 2026년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/implement-serverless-multiagent-bedrock-claude-agent-sdk/)
-2. 김제삼, **"LangGraph와 Amazon Bedrock을 활용한 Multi-Agent 시스템 구축"**, *AWS Korea Tech Blog*, 2025년 6월. [Link](https://aws.amazon.com/ko/blogs/tech/build-multi-agent-systems-with-langgraph-and-amazon-bedrock/)
-3. 김제삼 외 2, **"Bedrock Data Automation과 GraphRAG를 활용한 비정형 데이터 처리"**, *AWS Korea Tech Blog*, 2025년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/bedrock-data-automation-graphrag/)
-4. 김제삼 외 1, **"Amazon Bedrock의 파운데이션 모델을 활용한 효과적인 PDF 파싱을 위한 프롬프트 엔지니어링 기법"**, *AWS Korea Tech Blog*, 2024. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-bedrock-claude3-parsing/)
-5. 김제삼 외 4, **"How LotteON built dynamic A/B testing for their personalized recommendation system"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-dynamic-a-b-testing-for-their-personalized-recommendation-system/)
-6. 김제삼 외 4, **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
-7. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 1부: Dynamic A/B Testing 아키텍처 구축"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
-8. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 2부: Amazon SageMaker를 활용한 MLOps 구성 및 추천 모델 실시간 서비스"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
+### 2026
 
-## 📝 AI Tech Blog
+**Deep Insight Series (AWS Korea Tech Blog, 2026년 4월, 김제삼 외 5인)** — 프로덕션 Multi-Agent 시스템의 설계 원칙을 다룬 3부작
 
-- **AI/ML 기술 심층분석, 논문 리뷰, AWS 아키텍처 설계**를 다루는 개인 기술 블로그
-- [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
+1. **"프로덕션 Multi-Agent 시스템이 해결해야 할 5가지 문제 – Deep Insight 아키텍처로 배우는 실전 설계"**. [Link](https://aws.amazon.com/ko/blogs/tech/practical-design-lessons-from-the-deep-insight-arch/)
+2. **"Context Window 한계를 넘어서 – Deep Insight 개발 여정으로 배우는 Context Engineering 실전 기법"**. [Link](https://aws.amazon.com/ko/blogs/tech/context-engineering-from-deep-insight/)
+3. **"하네스 엔지니어링으로 본 Deep Insight – 로컬 개발에서 프로덕션 운영까지의 설계 여정"**. [Link](https://aws.amazon.com/ko/blogs/tech/harness-engineering-from-deep-insight/)
+
+4. 김제삼, **"Amazon Bedrock과 Claude Agent SDK로 서버리스 멀티 에이전트 구현하기"**, *AWS Korea Tech Blog*, 2026년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/implement-serverless-multiagent-bedrock-claude-agent-sdk/)
+
+### 2025
+
+5. 김제삼, **"LangGraph와 Amazon Bedrock을 활용한 Multi-Agent 시스템 구축"**, *AWS Korea Tech Blog*, 2025년 6월. [Link](https://aws.amazon.com/ko/blogs/tech/build-multi-agent-systems-with-langgraph-and-amazon-bedrock/)
+6. 김제삼 외 2, **"Bedrock Data Automation과 GraphRAG를 활용한 비정형 데이터 처리"**, *AWS Korea Tech Blog*, 2025년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/bedrock-data-automation-graphrag/)
+
+### 2024
+
+7. 김제삼 외 1, **"Amazon Bedrock의 파운데이션 모델을 활용한 효과적인 PDF 파싱을 위한 프롬프트 엔지니어링 기법"**, *AWS Korea Tech Blog*, 2024. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-bedrock-claude3-parsing/)
+
+### 2023
+
+8. 김제삼 외 4, **"How LotteON built dynamic A/B testing for their personalized recommendation system"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-dynamic-a-b-testing-for-their-personalized-recommendation-system/)
+9. 김제삼 외 4, **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
+10. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 1부: Dynamic A/B Testing 아키텍처 구축"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
+11. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 2부: Amazon SageMaker를 활용한 MLOps 구성 및 추천 모델 실시간 서비스"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
 
 ## 🎤 Recent AWS Public Speaking Engagements
 
+### 2025
+
 1. 김제삼, 전혜문 (Samsung C&T), **"삼성물산의 AI Agent를 활용한 Cognitive Building Platform"**, AWS AI x Industry Week Conference, 2025년 10월 15일. [YouTube](https://youtu.be/RVmNhuRe8EY?si=TqsVLdAesU2VuhTc)
-3. 김제삼 외 1, **"RAG 정확도 향상 비결: Amazon Bedrock Knowledge Base 완전 정복"**, AWS Summit Seoul Conference, 2025년 5월 15일. [YouTube](https://youtu.be/RVmNhuRe8EY?si=TqsVLdAesU2VuhTc)
-4. 김제삼 외 다수, **"ComicAI Studio Face Story"** (Expo Booth), AWS Summit Seoul Conference, 2025년 5월 15-16일. 만화가 허영만 작가 협업, 4,700+ 명 체험. [aws-samples GitHub](https://github.com/aws-samples/amazon-nova-samples/tree/main/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio)
+2. 김제삼 외 1, **"RAG 정확도 향상 비결: Amazon Bedrock Knowledge Base 완전 정복"**, AWS Summit Seoul Conference, 2025년 5월 15일.
+3. 김제삼 외 다수, **"ComicAI Studio Face Story"** (Expo Booth), AWS Summit Seoul Conference, 2025년 5월 15-16일. 만화가 허영만 작가 협업, 4,700+ 명 체험. [aws-samples GitHub](https://github.com/aws-samples/amazon-nova-samples/tree/main/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio)
+4. 김제삼, **"AWS Bedrock GraphRAG Workshop"**, 2025년 6월 30일-7월 1일. 참석자 79명, CSAT 4.51/5.0.
 5. 김제삼, **"Amazon Bedrock Data Automation과 Knowledge Base로 구현하는 차세대 데이터 인텔리전스"**, AWS Innovate AI/ML 특집, 2025년 3월 6일. [Link](https://aws.amazon.com/events/aws-innovate/apj/aiml-data/)
-6. 김제삼, **"AWS Bedrock GraphRAG Workshop"**, 2025년 6월 30일-7월 1일. 참석자 79명, CSAT 4.51/5.0.
+
+### 2024
+
+6. 김제삼 외 1, **"Amazon SageMaker Canvas의 새로운 LLM 기능으로 생성형 AI 활용하기"**, AWS Summit Seoul Conference, 2024년 5월. [YouTube](https://youtu.be/Qp31OpLTDX4?si=Y8f9Gn0UyM9VNrqv)
 7. 김제삼, **"AWS Data & AI Roadshow 2024"**, 2024년 3월 25-27일.
-8. 김제삼 외 1, **"Amazon SageMaker Canvas의 새로운 LLM 기능으로 생성형 AI 활용하기"**, AWS Summit Seoul Conference, 2024년 5월. [YouTube](https://youtu.be/Qp31OpLTDX4?si=Y8f9Gn0UyM9VNrqv)
 8. 김제삼 외 1, **"지능형 Agent로 구현하는 생성형 AI 애플리케이션"**, *레벨 200-300*, 2024 AWS Innovate AI/ML 특집, 2024년. [Link](https://aws.amazon.com/ko/events/aws-innovate/apj/aiml-data/)
+
+### 2023
+
 9. 김제삼 외 1, **"데이터 과학자가 직접 만들고 실행하는 MLOps"**, *레벨 300*, 2023 AWS Innovate AI/ML 특집, 2023년.
 
 ## 💻 Workshops, GitHub Repositories and Technical Assets
@@ -35,16 +62,20 @@
 3. **AWS PowerPoint Script Generator**: Quack the Code Challenge, AWS Deck 스크립트 자동 생성. [GitHub](https://github.com/jesamkim/aws-pptx-script-generator)
 4. **Amazon Bedrock Strands Agents Workshop**: AI x Industry Week 2025, CSAT 4.54/5.0. 실용적인 AI Agent 구현 워크샵. [GitHub](https://github.com/chloe-kwak/strands-agent-workshop) | [YouTube](https://youtu.be/TUvQ4kC15IY)
 5. **Easy Vector & Graph RAG Workshop**: TechCamp 2025, 2,024명 수강. 현재 다른 SA들의 고객 교육 표준 콘텐츠로 활용. [GitHub](https://github.com/aws-samples/aws-ai-ml-workshop-kr)
-6. **AWS AI Assistant Chrome Extension**: Chrome 확장 프로그램, AWS AI 지원. [GitHub](https://github.com/jesamkim/chrome-ai)
-7. **Agentic RAG Chatbot**: Agentic RAG 패턴. [GitHub](https://github.com/jesamkim/sct-spec-kb-poc)
-8. **DWF Analyzer MCP Server**: AutoCAD DWF 도면 분석 MCP 서버. [GitHub](https://github.com/jesamkim/dwf-analyzer-mcp)
-9. **Amazon Bedrock TwelveLabs Pegasus 1.2 비디오 분석기**: 비디오 파일 분석 및 요약. [GitHub](https://github.com/jesamkim/bedrock-pegasus-video-analyzer)
+6. **Amazon Nova Forge**: Amazon Nova Micro 한국어 감성 분류 SFT 실험. 합성 데이터 500개로 Fine-tuning, 베이스 대비 정확도 개선 정량 측정. [GitHub](https://github.com/jesamkim/nova-forge)
+7. **Bedrock TwelveLabs Video Understanding PoC**: Bedrock에서 Twelve Labs Pegasus 1.2 + Marengo Embed 3.0으로 비디오 이해 및 비디오 RAG 파이프라인 검증. [GitHub](https://github.com/jesamkim/bedrock-twelvelabs)
+8. **Amazon Bedrock TwelveLabs Pegasus 1.2 비디오 분석기**: 비디오 파일 분석 및 요약 파이프라인. [GitHub](https://github.com/jesamkim/bedrock-pegasus-video-analyzer)
+9. **DWF Analyzer MCP Server**: AutoCAD DWF 도면 분석 MCP 서버. [GitHub](https://github.com/jesamkim/dwf-analyzer-mcp)
 10. **PDF 도면 파싱**: Amazon Bedrock을 활용한 건설 도면 파싱. [GitHub](https://github.com/jesamkim/diagram-parsing)
-11. **Voice Chatbot**: Transcribe, Polly, Bedrock을 활용한 음성 챗봇. [GitHub](https://github.com/jesamkim/voice-chat-with-bedrock)
-12. **AWS GenAI Workshop for Retail**: 리테일 산업 GenAI 워크샵. [GitHub](https://github.com/jesamkim/aws-genai-for-retail)
-13. **Amazon Nova Forge**: Amazon Nova Micro 한국어 감성 분류 SFT 실험. 합성 데이터 500개로 Fine-tuning, 베이스 대비 정확도 개선 정량 측정. [GitHub](https://github.com/jesamkim/nova-forge)
-14. **Bedrock TwelveLabs Video Understanding PoC**: Bedrock에서 Twelve Labs Pegasus 1.2 + Marengo Embed 3.0으로 비디오 이해 및 비디오 RAG 파이프라인 검증. [GitHub](https://github.com/jesamkim/bedrock-twelvelabs)
+11. **Agentic RAG Chatbot**: Agentic RAG 패턴 PoC. [GitHub](https://github.com/jesamkim/sct-spec-kb-poc)
+12. **Voice Chatbot**: Transcribe, Polly, Bedrock을 활용한 음성 챗봇. [GitHub](https://github.com/jesamkim/voice-chat-with-bedrock)
+13. **AWS AI Assistant Chrome Extension**: AWS 관련 작업을 돕는 Chrome 확장 프로그램. [GitHub](https://github.com/jesamkim/chrome-ai)
+14. **AWS GenAI Workshop for Retail**: 리테일 산업 대상 GenAI 워크샵 콘텐츠. [GitHub](https://github.com/jesamkim/aws-genai-for-retail)
 
+## 📝 AI Tech Blog
+
+- **AI/ML 기술 심층분석, 논문 리뷰, AWS 아키텍처 설계**를 다루는 개인 기술 블로그
+- [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
 
 ## 🏅 Recent Certificates and Awards
 
@@ -66,7 +97,11 @@
 
 ### Amazon Awesome Builder Awards
 
-- **AWS Summit Seoul 2025 Expo - ComicAI Studio Face Story**, May 2025
+- **AWS Summit Seoul 2025 Expo – ComicAI Studio Face Story**, May 2025
 - **Amazon Personalize Cross-Account Support**, March 2025
-- **GenAI Certification - Booster Program**, January 2025
-- **기타 10+ Amazon Awesome Awards** (GenAI 프로젝트, 고객 지원, 이벤트 기여)
+- **GenAI Certification – Booster Program**, January 2025
+- **기타 10+ Amazon Awesome Awards** (GenAI 프로젝트, 고객 지원, 이벤트 기여 관련)
+
+---
+
+*Last updated: 2026-04-23*
