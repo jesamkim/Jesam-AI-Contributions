@@ -7,6 +7,32 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 
 ---
 
+## 🎤 Recent AWS Public Speaking Engagements
+
+### 2026
+
+1. 김제삼, 박경수 (AWS), **"Strands Agents와 함께 스스로 진화하는 AI 에이전트"** (*DVT205*), **AWS Summit Seoul 2026**, 2026년 5월. Day 2 / Track 3 (Developer Tools), COEX. 청중 1,186명 (Room Fill 118.6%, 만석 초과), **Speaker CSAT 4.82/5.0** (Day 2 Breakout 44개 세션 중 8위), Content CSAT 4.77. [다시보기](https://summitseoul.awslivestream.com/sel-dvt205/live/)
+   > Strands Agents를 활용한 자율 AI 에이전트 구축 방법을 소개. 자가 개선 메커니즘으로 지식 격차를 식별하고 추론 전략을 수정하며, 동적 도구 생성과 실시간 스트리밍으로 협업. 모델 기반 접근으로 장기간 독립 운영되며 효율성을 지속 향상시키는 차세대 자율 AI 시스템을 다룸.
+2. 김제삼, 최건용 (AWS), **"쌓여있는 문서와 도면 속 숨은 가치, AI로 꺼내다"**, *Session 3*, **2nd AWS EPC Executive Roundtable** ("Rewriting the Future of Construction with AI"), 2026년 4월 6일. The Westin Chosun Seoul, 삼성물산·POSCO E&C·GS E&C·SK에코플랜트·롯데건설·HDC Labs 등 국내 EPC 주요 기업 CxO 22명 참석. **세션 CSAT 4.68/5.0 (3개 세션 중 최고점)**, Overall CSAT 4.62/5.0, 23 net new leads 창출.
+
+### 2025
+
+3. 김제삼, 전혜문 (Samsung C&T), **"삼성물산의 AI Agent를 활용한 Cognitive Building Platform"**, AWS AI x Industry Week Conference, 2025년 10월 15일. [YouTube](https://youtu.be/RVmNhuRe8EY?si=TqsVLdAesU2VuhTc)
+4. 김제삼 외 1, **"RAG 정확도 향상 비결: Amazon Bedrock Knowledge Base 완전 정복"**, AWS Summit Seoul Conference, 2025년 5월 15일.
+5. 김제삼 외 다수, **"ComicAI Studio Face Story"** (Expo Booth), AWS Summit Seoul Conference, 2025년 5월 15-16일. 만화가 허영만 작가 협업, 4,700+ 명 체험. [aws-samples GitHub](https://github.com/aws-samples/amazon-nova-samples/tree/main/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio)
+6. 김제삼, **"AWS Bedrock GraphRAG Workshop"**, 2025년 6월 30일-7월 1일. 참석자 79명, CSAT 4.51/5.0.
+7. 김제삼, **"Amazon Bedrock Data Automation과 Knowledge Base로 구현하는 차세대 데이터 인텔리전스"**, AWS Innovate AI/ML 특집, 2025년 3월 6일. [Link](https://aws.amazon.com/events/aws-innovate/apj/aiml-data/)
+
+### 2024
+
+8. 김제삼 외 1, **"Amazon SageMaker Canvas의 새로운 LLM 기능으로 생성형 AI 활용하기"**, AWS Summit Seoul Conference, 2024년 5월. [YouTube](https://youtu.be/Qp31OpLTDX4?si=Y8f9Gn0UyM9VNrqv)
+9. 김제삼, **"AWS Data & AI Roadshow 2024"**, 2024년 3월 25-27일.
+10. 김제삼 외 1, **"지능형 Agent로 구현하는 생성형 AI 애플리케이션"**, *레벨 200-300*, 2024 AWS Innovate AI/ML 특집, 2024년. [Link](https://aws.amazon.com/ko/events/aws-innovate/apj/aiml-data/)
+
+### 2023
+
+11. 김제삼 외 1, **"데이터 과학자가 직접 만들고 실행하는 MLOps"**, *레벨 300*, 2023 AWS Innovate AI/ML 특집, 2023년.
+
 ## 📑 Technical Blog Posts and Publications
 
 ### 2026
@@ -34,32 +60,6 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 9. 김제삼 외 4, **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
 10. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 1부: Dynamic A/B Testing 아키텍처 구축"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
 11. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 2부: Amazon SageMaker를 활용한 MLOps 구성 및 추천 모델 실시간 서비스"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
-
-## 🎤 Recent AWS Public Speaking Engagements
-
-### 2026
-
-1. 김제삼, 박경수 (AWS), **"Strands Agents와 함께 스스로 진화하는 AI 에이전트"** (*DVT205*), **AWS Summit Seoul 2026**, 2026년 5월. Day 2 / Track 3 (Developer Tools), COEX. 청중 1,186명 (Room Fill 118.6%, 만석 초과), **Speaker CSAT 4.82/5.0** (Day 2 Breakout 44개 세션 중 8위), Content CSAT 4.77. [다시보기](https://summitseoul.awslivestream.com/sel-dvt205/live/)
-   > Strands Agents를 활용한 자율 AI 에이전트 구축 방법을 소개. 자가 개선 메커니즘으로 지식 격차를 식별하고 추론 전략을 수정하며, 동적 도구 생성과 실시간 스트리밍으로 협업. 모델 기반 접근으로 장기간 독립 운영되며 효율성을 지속 향상시키는 차세대 자율 AI 시스템을 다룸.
-2. 김제삼, 최건용 (AWS), **"쌓여있는 문서와 도면 속 숨은 가치, AI로 꺼내다"**, *Session 3*, **2nd AWS EPC Executive Roundtable** ("Rewriting the Future of Construction with AI"), 2026년 4월 6일. The Westin Chosun Seoul, 삼성물산·POSCO E&C·GS E&C·SK에코플랜트·롯데건설·HDC Labs 등 국내 EPC 주요 기업 CxO 22명 참석. **세션 CSAT 4.68/5.0 (3개 세션 중 최고점)**, Overall CSAT 4.62/5.0, 23 net new leads 창출.
-
-### 2025
-
-3. 김제삼, 전혜문 (Samsung C&T), **"삼성물산의 AI Agent를 활용한 Cognitive Building Platform"**, AWS AI x Industry Week Conference, 2025년 10월 15일. [YouTube](https://youtu.be/RVmNhuRe8EY?si=TqsVLdAesU2VuhTc)
-4. 김제삼 외 1, **"RAG 정확도 향상 비결: Amazon Bedrock Knowledge Base 완전 정복"**, AWS Summit Seoul Conference, 2025년 5월 15일.
-5. 김제삼 외 다수, **"ComicAI Studio Face Story"** (Expo Booth), AWS Summit Seoul Conference, 2025년 5월 15-16일. 만화가 허영만 작가 협업, 4,700+ 명 체험. [aws-samples GitHub](https://github.com/aws-samples/amazon-nova-samples/tree/main/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio)
-6. 김제삼, **"AWS Bedrock GraphRAG Workshop"**, 2025년 6월 30일-7월 1일. 참석자 79명, CSAT 4.51/5.0.
-7. 김제삼, **"Amazon Bedrock Data Automation과 Knowledge Base로 구현하는 차세대 데이터 인텔리전스"**, AWS Innovate AI/ML 특집, 2025년 3월 6일. [Link](https://aws.amazon.com/events/aws-innovate/apj/aiml-data/)
-
-### 2024
-
-8. 김제삼 외 1, **"Amazon SageMaker Canvas의 새로운 LLM 기능으로 생성형 AI 활용하기"**, AWS Summit Seoul Conference, 2024년 5월. [YouTube](https://youtu.be/Qp31OpLTDX4?si=Y8f9Gn0UyM9VNrqv)
-9. 김제삼, **"AWS Data & AI Roadshow 2024"**, 2024년 3월 25-27일.
-10. 김제삼 외 1, **"지능형 Agent로 구현하는 생성형 AI 애플리케이션"**, *레벨 200-300*, 2024 AWS Innovate AI/ML 특집, 2024년. [Link](https://aws.amazon.com/ko/events/aws-innovate/apj/aiml-data/)
-
-### 2023
-
-11. 김제삼 외 1, **"데이터 과학자가 직접 만들고 실행하는 MLOps"**, *레벨 300*, 2023 AWS Innovate AI/ML 특집, 2023년.
 
 ## 💻 Workshops, GitHub Repositories and Technical Assets
 

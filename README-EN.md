@@ -7,6 +7,32 @@ Solutions Architect at AWS Korea helping customers adopt **Generative AI, Multi-
 
 ---
 
+## 🎤 Recent AWS Public Speaking Engagements
+
+### 2026
+
+1. Jesam Kim, Kyoungsu Park (AWS), **"Self-Evolving AI Agents with Strands Agents"** (*DVT205*), **AWS Summit Seoul 2026**, May 2026. Day 2 / Track 3 (Developer Tools), COEX. 1,186 attendees (118.6% room fill, over capacity), **Speaker CSAT 4.82/5.0** (8th of 44 Day 2 breakout sessions), Content CSAT 4.77. [Replay](https://summitseoul.awslivestream.com/sel-dvt205/live/)
+   > How to build autonomous AI agents with Strands Agents: self-improvement mechanisms that identify knowledge gaps and revise reasoning strategies, collaboration through dynamic tool generation and real-time streaming, and a model-driven approach to next-generation autonomous AI systems that operate independently over long horizons while continuously improving their efficiency.
+2. Jesam Kim, Geunyong Choi (AWS), **"Unlocking Hidden Value from Accumulated Documents and Drawings with AI"**, *Session 3*, **2nd AWS EPC Executive Roundtable** ("Rewriting the Future of Construction with AI"), April 6, 2026. The Westin Chosun Seoul. Attended by 22 CxO-level executives from leading Korean EPC companies including Samsung C&T, POSCO E&C, GS E&C, SK Ecoplant, Lotte E&C, and HDC Labs. **Session CSAT 4.68/5.0 (highest among three sessions)**, Overall CSAT 4.62/5.0, generated 23 net new leads.
+
+### 2025
+
+3. Jesam Kim, Hyemun Jeon (Samsung C&T), **"Samsung C&T's Cognitive Building Platform with AI Agent"**, AWS AI x Industry Week Conference, October 15, 2025. [YouTube](https://youtu.be/RVmNhuRe8EY?si=TqsVLdAesU2VuhTc)
+4. Jesam Kim et al., **"Master Amazon Bedrock Knowledge Base for RAG Accuracy Improvement"**, AWS Summit Seoul Conference, May 15, 2025.
+5. Jesam Kim et al., **"ComicAI Studio Face Story"** (Expo Booth), AWS Summit Seoul Conference, May 15-16, 2025. Collaboration with cartoonist Huh Young-man, 4,700+ participants experienced. [aws-samples GitHub](https://github.com/aws-samples/amazon-nova-samples/tree/main/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio)
+6. Jesam Kim, **"AWS Bedrock GraphRAG Workshop"**, June 30 - July 1, 2025. 79 attendees, CSAT 4.51/5.0.
+7. Jesam Kim, **"Next-Generation Data Intelligence with Amazon Bedrock Data Automation and Knowledge Base"**, AWS Innovate AI/ML Special, March 6, 2025. [Link](https://aws.amazon.com/events/aws-innovate/apj/aiml-data/)
+
+### 2024
+
+8. Jesam Kim et al., **"Leveraging Generative AI with Amazon SageMaker Canvas's New LLM Features"**, AWS Summit Seoul Conference, May 2024. [YouTube](https://youtu.be/Qp31OpLTDX4?si=Y8f9Gn0UyM9VNrqv)
+9. Jesam Kim, **"AWS Data & AI Roadshow 2024"**, March 25-27, 2024.
+10. Jesam Kim et al., **"Generative AI Applications with Intelligent Agents"**, *Level 200-300*, 2024 AWS Innovate AI/ML Special, 2024. [Link](https://aws.amazon.com/ko/events/aws-innovate/apj/aiml-data/)
+
+### 2023
+
+11. Jesam Kim et al., **"MLOps Built and Executed by Data Scientists"**, *Level 300*, 2023 AWS Innovate AI/ML Special, 2023.
+
 ## 📑 Technical Blog Posts and Publications
 
 ### 2026
@@ -34,32 +60,6 @@ Solutions Architect at AWS Korea helping customers adopt **Generative AI, Multi-
 9. Jesam Kim et al., **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
 10. Jesam Kim et al., **"Building a Personalized Recommendation System with LotteON Case Study, Part 1: Dynamic A/B Testing Architecture"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
 11. Jesam Kim et al., **"Building a Personalized Recommendation System with LotteON Case Study, Part 2: MLOps Configuration and Real-time Recommendation Model Service with Amazon SageMaker"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
-
-## 🎤 Recent AWS Public Speaking Engagements
-
-### 2026
-
-1. Jesam Kim, Kyoungsu Park (AWS), **"Self-Evolving AI Agents with Strands Agents"** (*DVT205*), **AWS Summit Seoul 2026**, May 2026. Day 2 / Track 3 (Developer Tools), COEX. 1,186 attendees (118.6% room fill, over capacity), **Speaker CSAT 4.82/5.0** (8th of 44 Day 2 breakout sessions), Content CSAT 4.77. [Replay](https://summitseoul.awslivestream.com/sel-dvt205/live/)
-   > How to build autonomous AI agents with Strands Agents: self-improvement mechanisms that identify knowledge gaps and revise reasoning strategies, collaboration through dynamic tool generation and real-time streaming, and a model-driven approach to next-generation autonomous AI systems that operate independently over long horizons while continuously improving their efficiency.
-2. Jesam Kim, Geunyong Choi (AWS), **"Unlocking Hidden Value from Accumulated Documents and Drawings with AI"**, *Session 3*, **2nd AWS EPC Executive Roundtable** ("Rewriting the Future of Construction with AI"), April 6, 2026. The Westin Chosun Seoul. Attended by 22 CxO-level executives from leading Korean EPC companies including Samsung C&T, POSCO E&C, GS E&C, SK Ecoplant, Lotte E&C, and HDC Labs. **Session CSAT 4.68/5.0 (highest among three sessions)**, Overall CSAT 4.62/5.0, generated 23 net new leads.
-
-### 2025
-
-3. Jesam Kim, Hyemun Jeon (Samsung C&T), **"Samsung C&T's Cognitive Building Platform with AI Agent"**, AWS AI x Industry Week Conference, October 15, 2025. [YouTube](https://youtu.be/RVmNhuRe8EY?si=TqsVLdAesU2VuhTc)
-4. Jesam Kim et al., **"Master Amazon Bedrock Knowledge Base for RAG Accuracy Improvement"**, AWS Summit Seoul Conference, May 15, 2025.
-5. Jesam Kim et al., **"ComicAI Studio Face Story"** (Expo Booth), AWS Summit Seoul Conference, May 15-16, 2025. Collaboration with cartoonist Huh Young-man, 4,700+ participants experienced. [aws-samples GitHub](https://github.com/aws-samples/amazon-nova-samples/tree/main/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio)
-6. Jesam Kim, **"AWS Bedrock GraphRAG Workshop"**, June 30 - July 1, 2025. 79 attendees, CSAT 4.51/5.0.
-7. Jesam Kim, **"Next-Generation Data Intelligence with Amazon Bedrock Data Automation and Knowledge Base"**, AWS Innovate AI/ML Special, March 6, 2025. [Link](https://aws.amazon.com/events/aws-innovate/apj/aiml-data/)
-
-### 2024
-
-8. Jesam Kim et al., **"Leveraging Generative AI with Amazon SageMaker Canvas's New LLM Features"**, AWS Summit Seoul Conference, May 2024. [YouTube](https://youtu.be/Qp31OpLTDX4?si=Y8f9Gn0UyM9VNrqv)
-9. Jesam Kim, **"AWS Data & AI Roadshow 2024"**, March 25-27, 2024.
-10. Jesam Kim et al., **"Generative AI Applications with Intelligent Agents"**, *Level 200-300*, 2024 AWS Innovate AI/ML Special, 2024. [Link](https://aws.amazon.com/ko/events/aws-innovate/apj/aiml-data/)
-
-### 2023
-
-11. Jesam Kim et al., **"MLOps Built and Executed by Data Scientists"**, *Level 300*, 2023 AWS Innovate AI/ML Special, 2023.
 
 ## 💻 Workshops, GitHub Repositories and Technical Assets
 
