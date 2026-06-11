@@ -83,6 +83,13 @@ Solutions Architect at AWS Korea helping customers adopt **Generative AI, Multi-
 - Personal tech blog covering **AI/ML deep dives, paper reviews, and AWS architecture design**
 - [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
 
+### Selected Posts (AWS / OpenAI)
+
+1. **"GPT-5.5 Comes to Bedrock – Running the OpenAI SDK As-Is via the Mantle Endpoint"**, May 2026. An analysis of Amazon Bedrock's OpenAI-compatible path (Mantle): migrating OpenAI SDK code to AWS with almost no changes, and when to choose the Responses API vs Chat Completions, grounded in official docs. [Link](https://jesamkim.github.io/ai-tech-blog/posts/bedrock-mantle-openai-migration/)
+2. **"AgentCore Managed Harness & Payments: The Era of Agents That Pay on Their Own"**, May 2026. Examines the Amazon Bedrock AgentCore Managed Harness and Payments previews together, from an agent deployment and payments perspective. [Link](https://jesamkim.github.io/ai-tech-blog/posts/2026-05-09-agentcore-managed-harness-and-payments/)
+3. **"A Deep Dive into Bedrock AgentCore Managed Harness"**, April 2026. Dissects agent deployment that takes only three declarations (model, systemPrompt, tools) from a Solutions Architect's perspective. [Link](https://jesamkim.github.io/ai-tech-blog/posts/2026-04-26-bedrock-agentcore-managed-harness-deep-dive/)
+4. **"When AI Designs Its Own Harness: Reproducing Meta HyperAgents on Amazon Bedrock"**, April 2026. Reproduces the self-improving agent framework (Meta HyperAgents) on Amazon Bedrock and summarizes the experiment. [Link](https://jesamkim.github.io/ai-tech-blog/posts/2026-04-13-meta-hyperagents-bedrock/)
+
 ## 🏅 Recent Certificates and Awards
 
 ### AWS Certifications (Latest First)
