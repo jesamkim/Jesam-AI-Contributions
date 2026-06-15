@@ -37,29 +37,30 @@ Solutions Architect at AWS Korea helping customers adopt **Generative AI, Multi-
 
 ### 2026
 
-**Deep Insight Series (AWS Korea Tech Blog, April 2026, Jesam Kim et al.)** — A three-part series on production-grade Multi-Agent system design.
+**Deep Insight Series (AWS Korea Tech Blog, April–June 2026, Jesam Kim et al.)** — A four-part series on production-grade Multi-Agent system design.
 
 1. **"5 Challenges Production Multi-Agent Systems Must Solve – Practical Design Lessons from the Deep Insight Architecture"**. [Link](https://aws.amazon.com/ko/blogs/tech/practical-design-lessons-from-the-deep-insight-arch/)
 2. **"Beyond the Context Window – Practical Context Engineering Techniques from the Deep Insight Development Journey"**. [Link](https://aws.amazon.com/ko/blogs/tech/context-engineering-from-deep-insight/)
 3. **"Deep Insight through the Lens of Harness Engineering – A Design Journey from Local Development to Production Operations"**. [Link](https://aws.amazon.com/ko/blogs/tech/harness-engineering-from-deep-insight/)
+4. **"Deep Insight Chatbot through the Lens of Inner Loop Engineering – Four Design Decisions for a Conversational Analytics Chatbot"**, June 2026. [Link](https://aws.amazon.com/ko/blogs/tech/inner-loop-engineering-deep-insight-chat-bot/)
 
-4. Jesam Kim, **"Implementing Serverless Multi-Agent Systems with Amazon Bedrock and Claude Agent SDK"**, *AWS Korea Tech Blog*, March 2026. [Link](https://aws.amazon.com/ko/blogs/tech/implement-serverless-multiagent-bedrock-claude-agent-sdk/)
+5. Jesam Kim, **"Implementing Serverless Multi-Agent Systems with Amazon Bedrock and Claude Agent SDK"**, *AWS Korea Tech Blog*, March 2026. [Link](https://aws.amazon.com/ko/blogs/tech/implement-serverless-multiagent-bedrock-claude-agent-sdk/)
 
 ### 2025
 
-5. Jesam Kim, **"Building Multi-Agent Systems with LangGraph and Amazon Bedrock"**, *AWS Korea Tech Blog*, June 2025. [Link](https://aws.amazon.com/ko/blogs/tech/build-multi-agent-systems-with-langgraph-and-amazon-bedrock/)
-6. Jesam Kim et al., **"Processing Unstructured Data with Bedrock Data Automation and GraphRAG"**, *AWS Korea Tech Blog*, March 2025. [Link](https://aws.amazon.com/ko/blogs/tech/bedrock-data-automation-graphrag/)
+6. Jesam Kim, **"Building Multi-Agent Systems with LangGraph and Amazon Bedrock"**, *AWS Korea Tech Blog*, June 2025. [Link](https://aws.amazon.com/ko/blogs/tech/build-multi-agent-systems-with-langgraph-and-amazon-bedrock/)
+7. Jesam Kim et al., **"Processing Unstructured Data with Bedrock Data Automation and GraphRAG"**, *AWS Korea Tech Blog*, March 2025. [Link](https://aws.amazon.com/ko/blogs/tech/bedrock-data-automation-graphrag/)
 
 ### 2024
 
-7. Jesam Kim et al., **"Prompt Engineering Techniques for Effective PDF Parsing Using Amazon Bedrock Foundation Models"**, *AWS Korea Tech Blog*, 2024. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-bedrock-claude3-parsing/)
+8. Jesam Kim et al., **"Prompt Engineering Techniques for Effective PDF Parsing Using Amazon Bedrock Foundation Models"**, *AWS Korea Tech Blog*, 2024. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-bedrock-claude3-parsing/)
 
 ### 2023
 
-8. Jesam Kim et al., **"How LotteON built dynamic A/B testing for their personalized recommendation system"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-dynamic-a-b-testing-for-their-personalized-recommendation-system/)
-9. Jesam Kim et al., **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
-10. Jesam Kim et al., **"Building a Personalized Recommendation System with LotteON Case Study, Part 1: Dynamic A/B Testing Architecture"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
-11. Jesam Kim et al., **"Building a Personalized Recommendation System with LotteON Case Study, Part 2: MLOps Configuration and Real-time Recommendation Model Service with Amazon SageMaker"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
+9. Jesam Kim et al., **"How LotteON built dynamic A/B testing for their personalized recommendation system"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-dynamic-a-b-testing-for-their-personalized-recommendation-system/)
+10. Jesam Kim et al., **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
+11. Jesam Kim et al., **"Building a Personalized Recommendation System with LotteON Case Study, Part 1: Dynamic A/B Testing Architecture"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
+12. Jesam Kim et al., **"Building a Personalized Recommendation System with LotteON Case Study, Part 2: MLOps Configuration and Real-time Recommendation Model Service with Amazon SageMaker"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
 
 ## 💻 Workshops, GitHub Repositories and Technical Assets
 
@@ -117,4 +118,4 @@ Solutions Architect at AWS Korea helping customers adopt **Generative AI, Multi-
 
 ---
 
-*Last updated: 2026-06-11*
+*Last updated: 2026-06-15*

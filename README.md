@@ -37,29 +37,30 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 
 ### 2026
 
-**Deep Insight Series (AWS Korea Tech Blog, 2026년 4월, 김제삼 외 5인)** — 프로덕션 Multi-Agent 시스템의 설계 원칙을 다룬 3부작
+**Deep Insight Series (AWS Korea Tech Blog, 2026년 4–6월, 김제삼 외 5인)** — 프로덕션 Multi-Agent 시스템의 설계 원칙을 다룬 4부작
 
 1. **"프로덕션 Multi-Agent 시스템이 해결해야 할 5가지 문제 – Deep Insight 아키텍처로 배우는 실전 설계"**. [Link](https://aws.amazon.com/ko/blogs/tech/practical-design-lessons-from-the-deep-insight-arch/)
 2. **"Context Window 한계를 넘어서 – Deep Insight 개발 여정으로 배우는 Context Engineering 실전 기법"**. [Link](https://aws.amazon.com/ko/blogs/tech/context-engineering-from-deep-insight/)
 3. **"하네스 엔지니어링으로 본 Deep Insight – 로컬 개발에서 프로덕션 운영까지의 설계 여정"**. [Link](https://aws.amazon.com/ko/blogs/tech/harness-engineering-from-deep-insight/)
+4. **"Inner Loop 엔지니어링으로 본 Deep Insight Chatbot – 대화형 분석 챗봇의 4가지 설계 결정"**, 2026년 6월. [Link](https://aws.amazon.com/ko/blogs/tech/inner-loop-engineering-deep-insight-chat-bot/)
 
-4. 김제삼, **"Amazon Bedrock과 Claude Agent SDK로 서버리스 멀티 에이전트 구현하기"**, *AWS Korea Tech Blog*, 2026년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/implement-serverless-multiagent-bedrock-claude-agent-sdk/)
+5. 김제삼, **"Amazon Bedrock과 Claude Agent SDK로 서버리스 멀티 에이전트 구현하기"**, *AWS Korea Tech Blog*, 2026년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/implement-serverless-multiagent-bedrock-claude-agent-sdk/)
 
 ### 2025
 
-5. 김제삼, **"LangGraph와 Amazon Bedrock을 활용한 Multi-Agent 시스템 구축"**, *AWS Korea Tech Blog*, 2025년 6월. [Link](https://aws.amazon.com/ko/blogs/tech/build-multi-agent-systems-with-langgraph-and-amazon-bedrock/)
-6. 김제삼 외 2, **"Bedrock Data Automation과 GraphRAG를 활용한 비정형 데이터 처리"**, *AWS Korea Tech Blog*, 2025년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/bedrock-data-automation-graphrag/)
+6. 김제삼, **"LangGraph와 Amazon Bedrock을 활용한 Multi-Agent 시스템 구축"**, *AWS Korea Tech Blog*, 2025년 6월. [Link](https://aws.amazon.com/ko/blogs/tech/build-multi-agent-systems-with-langgraph-and-amazon-bedrock/)
+7. 김제삼 외 2, **"Bedrock Data Automation과 GraphRAG를 활용한 비정형 데이터 처리"**, *AWS Korea Tech Blog*, 2025년 3월. [Link](https://aws.amazon.com/ko/blogs/tech/bedrock-data-automation-graphrag/)
 
 ### 2024
 
-7. 김제삼 외 1, **"Amazon Bedrock의 파운데이션 모델을 활용한 효과적인 PDF 파싱을 위한 프롬프트 엔지니어링 기법"**, *AWS Korea Tech Blog*, 2024. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-bedrock-claude3-parsing/)
+8. 김제삼 외 1, **"Amazon Bedrock의 파운데이션 모델을 활용한 효과적인 PDF 파싱을 위한 프롬프트 엔지니어링 기법"**, *AWS Korea Tech Blog*, 2024. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-bedrock-claude3-parsing/)
 
 ### 2023
 
-8. 김제삼 외 4, **"How LotteON built dynamic A/B testing for their personalized recommendation system"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-dynamic-a-b-testing-for-their-personalized-recommendation-system/)
-9. 김제삼 외 4, **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
-10. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 1부: Dynamic A/B Testing 아키텍처 구축"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
-11. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 2부: Amazon SageMaker를 활용한 MLOps 구성 및 추천 모델 실시간 서비스"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
+9. 김제삼 외 4, **"How LotteON built dynamic A/B testing for their personalized recommendation system"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-dynamic-a-b-testing-for-their-personalized-recommendation-system/)
+10. 김제삼 외 4, **"How LotteON built a personalized recommendation system using Amazon SageMaker and MLOps"**, *AWS Machine Learning Blog*, 2023. [Link](https://aws.amazon.com/blogs/machine-learning/how-lotteon-built-a-personalized-recommendation-system-using-amazon-sagemaker-and-mlops/)
+11. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 1부: Dynamic A/B Testing 아키텍처 구축"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-dynamic-ab-test/)
+12. 김제삼 외 4, **"롯데ON 사례로 본 개인화 추천 시스템 구축하기, 2부: Amazon SageMaker를 활용한 MLOps 구성 및 추천 모델 실시간 서비스"**, *AWS Korea Tech Blog*, 2023. [Link](https://aws.amazon.com/ko/blogs/tech/amazon-sagemaker-ncf-mlops/)
 
 ## 💻 Workshops, GitHub Repositories and Technical Assets
 
@@ -117,4 +118,4 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 
 ---
 
-*Last updated: 2026-06-11*
+*Last updated: 2026-06-15*
