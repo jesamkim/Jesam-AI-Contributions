@@ -1,7 +1,7 @@
 # 김제삼 (Jesam Kim)
 
 > **AWS Senior Solutions Architect** · Generative AI · Multi-Agent Systems · MLOps
-> [jesamkim@amazon.com](mailto:jesamkim@amazon.com) · [LinkedIn](https://www.linkedin.com/in/jesamkim) · [GitHub](https://github.com/jesamkim) · [AI Tech Blog](https://jesamkim.github.io/ai-tech-blog/)
+> [jesamkim@amazon.com](mailto:jesamkim@amazon.com) · [LinkedIn](https://www.linkedin.com/in/jesamkim) · [GitHub](https://github.com/jesamkim) · [AI Tech Blog](https://jesamkim.github.io/ai-tech-blog/) · [YouTube](https://www.youtube.com/@jay.nuguri)
 
 AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕는 Senior Solutions Architect입니다. AWS Korea Tech Blog와 AWS Machine Learning Blog에 여러 편을 기고했고, AWS Summit, Innovate, AI x Industry Week 등에서 발표했습니다. 오픈소스 프로젝트와 워크샵 자료도 운영합니다.
 
@@ -97,10 +97,12 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 20. **AWS AI Assistant Chrome Extension**: AWS 관련 작업을 돕는 Chrome 확장 프로그램. [GitHub](https://github.com/jesamkim/chrome-ai)
 21. **AWS GenAI Workshop for Retail**: 리테일 산업 대상 GenAI 워크샵 콘텐츠. [GitHub](https://github.com/jesamkim/aws-genai-for-retail)
 
-## 📝 AI Tech Blog
+## 📝 AI Tech Blog & YouTube
 
 - **AI/ML 기술 심층분석, 논문 리뷰, AWS 아키텍처 설계**를 다루는 개인 기술 블로그
 - [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
+- YouTube "제이너구리": AI 서비스, 논문 리뷰, AWS 서비스 개념을 다루는 채널
+- [https://www.youtube.com/@jay.nuguri](https://www.youtube.com/@jay.nuguri)
 
 ### Selected Posts (AWS / OpenAI)
 
@@ -145,4 +147,4 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 
 ---
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*

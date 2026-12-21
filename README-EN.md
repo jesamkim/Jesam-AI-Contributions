@@ -1,7 +1,7 @@
 # Jesam Kim
 
 > **AWS Senior Solutions Architect** · Generative AI · Multi-Agent Systems · MLOps
-> [jesamkim@amazon.com](mailto:jesamkim@amazon.com) · [LinkedIn](https://www.linkedin.com/in/jesamkim) · [GitHub](https://github.com/jesamkim) · [AI Tech Blog](https://jesamkim.github.io/ai-tech-blog/)
+> [jesamkim@amazon.com](mailto:jesamkim@amazon.com) · [LinkedIn](https://www.linkedin.com/in/jesamkim) · [GitHub](https://github.com/jesamkim) · [AI Tech Blog](https://jesamkim.github.io/ai-tech-blog/) · [YouTube](https://www.youtube.com/@jay.nuguri)
 
 Senior Solutions Architect at AWS Korea helping customers adopt **Generative AI, Multi-Agent systems, and MLOps** at production scale. Regular contributor to the AWS Korea Tech Blog and AWS Machine Learning Blog, speaker at AWS Summit, AWS Innovate, and AWS AI x Industry Week, and maintainer of multiple open-source assets and workshops.
 
@@ -97,10 +97,12 @@ Senior Solutions Architect at AWS Korea helping customers adopt **Generative AI,
 20. **AWS AI Assistant Chrome Extension**: Chrome extension for AWS-related assistance. [GitHub](https://github.com/jesamkim/chrome-ai)
 21. **AWS GenAI Workshop for Retail**: Retail industry GenAI workshop content. [GitHub](https://github.com/jesamkim/aws-genai-for-retail)
 
-## 📝 AI Tech Blog
+## 📝 AI Tech Blog & YouTube
 
 - Personal tech blog covering **AI/ML deep dives, paper reviews, and AWS architecture design**
 - [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
+- YouTube channel "제이너구리" (Jay Nuguri): AI services, paper reviews, and AWS service concepts (in Korean)
+- [https://www.youtube.com/@jay.nuguri](https://www.youtube.com/@jay.nuguri)
 
 ### Selected Posts (AWS / OpenAI)
 
@@ -145,4 +147,4 @@ Senior Solutions Architect at AWS Korea helping customers adopt **Generative AI,
 
 ---
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*
