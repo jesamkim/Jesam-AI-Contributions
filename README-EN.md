@@ -101,7 +101,7 @@ Senior Solutions Architect at AWS Korea helping customers adopt **Generative AI,
 
 - Personal tech blog covering **AI/ML deep dives, paper reviews, and AWS architecture design**
 - [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
-- YouTube channel "제이너구리" (Jay Nuguri): AI services, paper reviews, and AWS service concepts (in Korean)
+- YouTube channel "제이너구리" (Jay Nuguri): AI technology, paper reviews, and AWS service concepts (in Korean)
 - [https://www.youtube.com/@jay.nuguri](https://www.youtube.com/@jay.nuguri)
 
 ### Selected Posts (AWS / OpenAI)

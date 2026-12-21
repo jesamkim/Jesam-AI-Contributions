@@ -101,7 +101,7 @@ AWS Korea에서 고객의 **생성형 AI / Multi-Agent / MLOps** 도입을 돕�
 
 - **AI/ML 기술 심층분석, 논문 리뷰, AWS 아키텍처 설계**를 다루는 개인 기술 블로그
 - [https://jesamkim.github.io/ai-tech-blog/](https://jesamkim.github.io/ai-tech-blog/)
-- YouTube "제이너구리": AI 서비스, 논문 리뷰, AWS 서비스 개념을 다루는 채널
+- YouTube "제이너구리": AI 기술, 논문 리뷰, AWS 서비스 개념을 다루는 채널
 - [https://www.youtube.com/@jay.nuguri](https://www.youtube.com/@jay.nuguri)
 
 ### Selected Posts (AWS / OpenAI)
